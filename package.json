@@ -1,0 +1,44 @@
+{
+  "name": "ionic-supabase-stripe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .ts,.tsx",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:db:push": "supabase db push",
+    "supabase:db:reset": "supabase db reset",
+    "supabase:functions:serve": "supabase functions serve --env-file .env.local",
+    "supabase:functions:deploy": "supabase functions deploy"
+  },
+  "dependencies": {
+    "@ionic/react": "^8.8.15",
+    "@ionic/react-router": "^8.8.15",
+    "@supabase/supabase-js": "^2.109.0",
+    "ionicons": "^8.0.13",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router": "5.3.4",
+    "react-router-dom": "5.3.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@types/react-router": "5.1.20",
+    "@types/react-router-dom": "5.3.3",
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
+    "@typescript-eslint/parser": "^8.65.0",
+    "@vitejs/plugin-react": "^6.0.3",
+    "eslint": "^10.8.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "typescript": "~5.9.2",
+    "vite": "^8.1.1"
+  }
+}

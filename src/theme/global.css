@@ -1,0 +1,99 @@
+.page-center {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.auth-page {
+  --background: linear-gradient(160deg, #ecfdf5 0%, #f4f7f6 45%, #e0f2fe 100%);
+}
+
+.auth-card {
+  max-width: 420px;
+  margin: 10vh auto 0;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: var(--app-card-radius);
+  box-shadow: 0 12px 40px rgba(15, 118, 110, 0.12);
+}
+
+.auth-card h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.75rem;
+}
+
+.muted {
+  color: #64748b;
+  margin-top: 0;
+}
+
+.auth-links {
+  display: block;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.auth-links a {
+  color: var(--ion-color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu-user {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 1rem;
+}
+
+.menu-user p {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.dash-hero {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.dash-avatar {
+  width: 72px;
+  height: 72px;
+}
+
+.profile-avatar-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.25rem 0 1rem;
+}
+
+.price span {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.feature-list {
+  padding-left: 1.1rem;
+  margin: 0 0 1rem;
+  color: #334155;
+}
+
+.feature-list li {
+  margin-bottom: 0.35rem;
+}
